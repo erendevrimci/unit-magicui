@@ -57,7 +57,7 @@
     "geist": "^1.2.2",
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.401.0",
-    "next": "14.2.4",
+    "next": "14.2.25",
     "next-contentlayer": "^0.3.4",
     "next-themes": "^0.3.0",
     "octokit": "^4.0.2",
